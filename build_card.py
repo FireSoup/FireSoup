@@ -4,7 +4,7 @@ import os
 import urllib.request
 from pathlib import Path
 
-GIF_PATH = Path("yunogasai.gif")
+GIF_PATH = Path("yunogasai_small.gif")
 OUT_PATH = Path("profile_card.svg")
 COLS = 68
 
