@@ -62,9 +62,9 @@
       <text x="26" y="359" class="amber" font-weight="bold">GitHub Stats</text>
       <text x="380" y="359" text-anchor="end" font-size="15" font-weight="bold" aria-hidden="true"><tspan class="plus">++++++++++++</tspan><tspan class="minus">------------</tspan></text>
       <text x="0" y="380" font-size="15.0">Repos:<tspan x="134" text-anchor="end" class="bold">8</tspan></text>
-      <text x="0" y="401" font-size="15.0">Commits:<tspan x="134" text-anchor="end" class="bold">143</tspan></text>
-      <text x="156" y="380" font-size="14.5">Lines Written:<tspan x="380" text-anchor="end" class="plus">+1,269,258</tspan></text>
-      <text x="156" y="401" font-size="14.5">Lines Deleted:<tspan x="380" text-anchor="end" class="minus">-1,229,428</tspan></text>
+      <text x="0" y="401" font-size="15.0">Commits:<tspan x="134" text-anchor="end" class="bold">144</tspan></text>
+      <text x="156" y="380" font-size="14.5">Lines Written:<tspan x="380" text-anchor="end" class="plus">+1,269,440</tspan></text>
+      <text x="156" y="401" font-size="14.5">Lines Deleted:<tspan x="380" text-anchor="end" class="minus">-1,229,651</tspan></text>
     </g>
     <use href="#prompt" x="20" y="417"/>
     <rect class="cursor" x="129" y="420" width="9" height="17" fill="white"/>
